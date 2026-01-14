@@ -1,0 +1,41 @@
+<!-- deposit.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Banco Pirata | Depositar</title>
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-light">
+
+  <nav class="navbar navbar-dark" style="background-color:#005f99;">
+    <span class="navbar-brand">Depositar dinero</span>
+  </nav>
+
+  <main class="container mt-4">
+
+    <section class="card shadow">
+      <div class="card-body">
+        <h5 class="card-title">Monto a depositar</h5>
+
+        <form id="depositForm">
+          <div class="form-group">
+            <label for="amount">Ingrese monto (CLP)</label>
+            <input type="number" id="amount" class="form-control" placeholder="Ej: 20000" required />
+          </div>
+
+          <button type="submit" class="btn btn-success btn-block">Depositar</button>
+        </form>
+
+        <a href="menu.html" class="btn btn-link btn-block mt-3">Volver al menú</a>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/deposit.js"></script>
+</body>
+</html>

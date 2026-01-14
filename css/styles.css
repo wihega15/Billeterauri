@@ -1,0 +1,120 @@
+/* ================================
+   Alke Wallet Coquimbo – Estilos
+   Identidad inspirada en la costa
+   ================================ */
+
+/* Colores base */
+:root {
+  --azul-coquimbo: #005f99;
+  --azul-claro: #e6f2f8;
+  --verde-exito: #28a745;
+  --rojo-alerta: #dc3545;
+  --gris-fondo: #f5f7fa;
+}
+
+body {
+  background-color: var(--gris-fondo);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #000000 !important;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+/* Texto de la navbar en amarillo */
+.navbar,
+.navbar-brand,
+.navbar .nav-link,
+.navbar span {
+  color: #f2c94c !important;
+}
+
+/* Marca */
+.navbar-brand {
+  font-weight: 600;
+}
+
+/* Cards */
+.card {
+  border-radius: 12px;
+  border: none;
+}
+
+.card-title {
+  font-weight: 600;
+}
+
+/* Botones */
+.btn-primary {
+  background-color: var(--azul-coquimbo);
+  border-color: var(--azul-coquimbo);
+}
+
+.btn-primary:hover {
+  background-color: #004a78;
+}
+
+.btn-success {
+  background-color: var(--verde-exito);
+}
+
+.btn-danger {
+  background-color: var(--rojo-alerta);
+}
+
+/* Saldo */
+#balance {
+  font-size: 2.2rem;
+}
+
+/* Links */
+.btn-link {
+  color: var(--azul-coquimbo);
+}
+
+.btn-link:hover {
+  text-decoration: none;
+  color: #003d63;
+}
+
+/* Formularios */
+.form-control {
+  border-radius: 8px;
+}
+
+/* Historial */
+#transactionsList .card {
+  background: linear-gradient(135deg, #ffffff, var(--azul-claro));
+}
+
+/* Responsive ajustes */
+@media (max-width: 576px) {
+  h2, h5 {
+    font-size: 1.1rem;
+  }
+
+  #balance {
+    font-size: 1.8rem;
+  }
+}
+/* ================================
+   Fondo con imagen SOLO en login
+   ================================ */
+
+.login-bg {
+  background-image: url("../img/coquimbo.jpg");
+  background-size: 70%;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 40vh;
+}
+
+/* Caja de login más legible */
+.login-bg .container {
+  background-color: rgba(255, 255, 255, 0.92);
+  padding: 40px;
+  border-radius: 52px;
+  margin-top: 80px;
+}

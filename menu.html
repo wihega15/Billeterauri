@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Banco Pirata | Menú Principal</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-light">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-dark" style="background-color:#005f99;">
+    <span class="navbar-brand mb-0 h1">Banco Pirata – Coquimbo</span>
+    <button id="logoutBtn" class="btn btn-outline-light btn-sm">Cerrar sesión</button>
+  </nav>
+
+  <!-- Contenido principal -->
+  <main class="container mt-4">
+
+    <!-- Saldo -->
+    <section class="card text-center mb-4 shadow">
+      <div class="card-body">
+        <h5 class="card-title">Saldo disponible en tu billetera</h5>
+        <h2 id="balance" class="text-success">$0</h2>
+        <small class="text-muted">Región de Coquimbo</small>
+      </div>
+    </section>
+
+    <!-- Acciones -->
+    <section class="row">
+      <div class="col-12 mb-3">
+        <a href="deposit.html" class="btn btn-primary btn-block">Depositar dinero</a>
+      </div>
+      <div class="col-12 mb-3">
+        <a href="sendmoney.html" class="btn btn-primary btn-block">Enviar dinero</a>
+      </div>
+      <div class="col-12">
+        <a href="transactions.html" class="btn btn-secondary btn-block">Últimos movimientos</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- JS -->
+  <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>
